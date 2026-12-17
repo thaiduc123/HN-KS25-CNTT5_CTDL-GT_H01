@@ -73,4 +73,14 @@ class LinkedQueue:
         """PHA 2 (Mục 4.6). Máy có mã bảo hành value rời hàng: bỏ node đầu tiên có giá trị value.
         Có thì trả True, không có thì trả False và hàng giữ nguyên."""
         # PHA_2
-        pass
+        current = self.head.next
+        prev = self.head
+        while current is not None:
+            if current.value == value:
+                prev.next = current.next
+                if current == self.tail:
+                    self.tail = prev
+                return True
+            prev = current
+            current = current.next
+        return False
