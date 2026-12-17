@@ -1,17 +1,17 @@
 # BÀI LÀM PHA 2 – HACKATHON 01
 
 - **Mã đề:** 10
-- **Họ tên:**
-- **Lớp:**
+- **Họ tên:*Thái Hồng Đức*
+- **Lớp:*KS25-CNTT5*
 - **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):*ChatGPT*
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 
 ## 4.6. Máy rời hàng chờ
 
 > Chấm trực tiếp trên file phonedoc/hang_doi.py (phương thức roi_hang).
 
-- [ ] roi_hang
+- [x] roi_hang
 
 ## 4.7. Kiểm thử roi_hang với pytest
 
@@ -21,7 +21,23 @@
 
 ```text
 (Dán kết quả vào đây – xoá dòng này)
+.F                                                                                                                                         [100%]
+=================================================================== FAILURES ====================================================================
+_____________________________________________________________ test_roi_may_dau_hang _____________________________________________________________
 
+    def test_roi_may_dau_hang():
+        q = LinkedQueue()
+        q.enqueue("May A")
+        q.enqueue("May B")
+        result = q.roi_hang("May A")
+    
+>       assert result == "May A"
+E       AssertionError: assert False == 'May A'
+
+test_roi_hang.py:29: AssertionError
+============================================================ short test summary info ============================================================ 
+FAILED test_roi_hang.py::test_roi_may_dau_hang - AssertionError: assert False == 'May A'
+1 failed, 1 passed in 0.08s
 ```
 
 ## 4.8. Kiểm chứng và phân tích
